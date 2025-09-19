@@ -1,0 +1,8 @@
+include:
+  - project: 'ddo/PortalHCL/devops/pipelines'
+    ref: develop
+    file: '/templates/hcl_intra_script_app.yml'
+    
+variables:
+  wcmSiteArea: "Script Portlet Library/Script Portlet Applications"
+  application_name: "organograma"

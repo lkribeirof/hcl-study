@@ -1,0 +1,57 @@
+2025-09-17 17:53:40 [] [debug]: Store directory location used: /opt/dev/workspace/hclSofy/pokeAPI/store
+2025-09-17 17:53:40 [] [debug]: config.json file not found in the store directory, generating a new one using configDefault.
+2025-09-17 17:53:40 [] [info]: config.json file not found, generating a new one: /opt/dev/workspace/hclSofy/pokeAPI/store/config.json
+2025-09-17 17:53:40 [] [debug]: This installation is a node-based version of DXClient.
+2025-09-17 17:53:40 [sp_push] [debug]: Inside validateOptions function
+2025-09-17 17:53:40 [sp_push] [debug]: Command name: deploy-scriptapplication
+2025-09-17 17:53:40 [sp_push] [debug]: Deploy script application execution started
+2025-09-17 17:53:40 [sp_push] [debug]: Entering the pushScriptApplication function.
+2025-09-17 17:53:40 [sp_push] [debug]: contentRoot: ./build
+2025-09-17 17:53:40 [sp_push] [debug]: urlPath: /wps/mycontenthandler
+2025-09-17 17:53:40 [sp_push] [debug]: Entering the validateConfig function.
+2025-09-17 17:53:40 [sp_push] [debug]: separator : /
+2025-09-17 17:53:40 [sp_push] [debug]: updated wcmContentPaths : Script Portlet Library/Script Portlet Applications/pokeapi
+2025-09-17 17:53:40 [sp_push] [debug]: Exiting the validateConfig function.
+2025-09-17 17:53:40 [sp_push] [debug]: constructedContentpath: Script Portlet Library/Script Portlet Applications/pokeapi
+2025-09-17 17:53:40 [sp_push] [debug]: wcmContentPaths: Script Portlet Library/Script Portlet Applications/pokeapi
+2025-09-17 17:53:40 [sp_push] [debug]: Entering the loadMainHtmlFile function.
+2025-09-17 17:53:40 [sp_push] [debug]: mainHtmlFile index.html, prebuiltZip: undefined
+2025-09-17 17:53:40 [sp_push] [debug]: Exiting the loadMainHtmlFile function.
+2025-09-17 17:53:40 [sp_push] [info]: Begin content push to Portal.
+2025-09-17 17:53:40 [sp_push] [debug]: Push URL: https://dx.sbx0022.play.hclsofy.com:443/wps/mycontenthandler.
+2025-09-17 17:53:40 [sp_push] [info]: WCM content ID: .
+2025-09-17 17:53:40 [sp_push] [info]: WCM Content Path: .
+2025-09-17 17:53:40 [sp_push] [info]: WCM Content Title: PokeAPI.
+2025-09-17 17:53:40 [sp_push] [info]: Main HTML file: index.html.
+2025-09-17 17:53:40 [sp_push] [info]: PrebuiltZip path does not exist.
+2025-09-17 17:53:40 [sp_push] [debug]: Entering the createZip function.
+2025-09-17 17:53:40 [sp_push] [debug]: contentRoot ; /opt/dev/workspace/hclSofy/pokeAPI/build
+2025-09-17 17:53:40 [sp_push] [debug]: tmpZip :{
+  name: '/tmp/tmp--47185-isKAVDENjn4C-.zip',
+  fd: undefined,
+  removeCallback: [Function: _cleanupCallback]
+}
+2025-09-17 17:53:40 [sp_push] [debug]: Ignore file not detected. Skipping checking of ignore paths.
+2025-09-17 17:53:41 [sp_push] [debug]: Exiting the createZip function.
+2025-09-17 17:53:41 [sp_push] [debug]: Entering the logZipInfo function.
+2025-09-17 17:53:41 [sp_push] [debug]: zipFilePath: /tmp/tmp--47185-isKAVDENjn4C-.zip, zippedFiles: []
+2025-09-17 17:53:41 [sp_push] [info]: Archive file: 
+
+	/tmp/tmp--47185-isKAVDENjn4C-.zip
+	(266058 bytes in 0 files) 
+.
+2025-09-17 17:53:41 [sp_push] [debug]: Exiting the logZipInfo function.
+2025-09-17 17:53:45 [sp_push] [debug]: Response of api call in axiosService - {
+  status: 200,
+  statusText: 'OK',
+  headers: [Object [AxiosHeaders]],
+  config: [Object],
+  request: [ClientRequest],
+  data: [Object]
+}
+2025-09-17 17:53:45 [sp_push] [info]: Content push was successful.
+2025-09-17 17:53:45 [sp_push] [info]: End content push to Portal.
+2025-09-17 17:53:45 [sp_push] [info]: Body content: {"results":{"status":"success","importedFiles":{"file":[{"filename":"HTML/index.html"},{"filename":"JavaScript/static/js/main.229a3619.js"},{"filename":"CSS/static/css/main.152457fa.css"},{"filename":"Other/manifest.json"},{"filename":"Other/asset-manifest.json"}]},"skippedFiles":"","message":"The file that you selected was imported successfully.","contentId":"8ef99f1d-6c3a-4e6d-af2e-268f21d17817"}}.
+2025-09-17 17:53:45 [sp_push] [debug]: Response code from the invoke function: { results: [Object] }
+2025-09-17 17:53:45 [sp_push] [debug]: Deploy script application execution completed
+2025-09-17 17:53:45 [sp_push] [debug]: Exit code : true, isValidationError : false

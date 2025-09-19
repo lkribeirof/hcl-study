@@ -1,0 +1,105 @@
+The disableGPU setting is set to undefined
+Not disabling GPU
+Main: Starting cleanup of stale files
+Main: Cleanup of stale files completed
+Main~createDefaultWorkingDir - Default working dir creation already attempted
+1758117268987 main info "Booting Postman 11.62.1, linux-6.14.0-29-generic on x64"
+1758117268989 main info "EventBus~initialize - Success"
+1758117268995 main info "Proxy configuration has not been setup"
+1758117268996 main info "CloudProxyManager~init - Success"
+1758117269125 main info "performShellDataMigration: Migration has already been done. Bailing out"
+1758117269144 main info "UpdateHandler~init - Success"
+1758117269157 main info "LeaderSelection: Initialized successfully"
+1758117269209 main info "GPU detected VID 32902 DID 17960 ACTIVE true"
+1758117269267 main info "main.js: Agent started"
+1758117269268 main info "shellController~init: Success"
+1758117269269 main info "shellMeta~init: Success"
+1758117269269 main info "partitionMigrationService: State of V7 partition:"
+1758117269269 main info "partitionMigrationService: V7 partitions",[]
+1758117269270 main info "partitionMigrationService~rectifyNamespaceOfScratchPadPartition: There is no partition with scratchpad namespace"
+1758117269270 main info "partitionMigrationService~rectifyNamespaceOfScratchPadPartition: There is no transit partition which could have been used for scratchpad"
+1758117269270 main info "partitionMigrationService~init: Success"
+1758117269271 main info "partitionMigrationService~runV8PartitionsIntegrity: Two way migration~ removing the following partitions from v8",[]
+1758117269272 main info "userPartitionService~_rectifyTheActivePartitionOfApplication: Setting the active partition to ",null
+1758117269280 main info "LinuxAutoUpdater~Cleanup - Initial cleanup successful"
+1758117269286 main info "newAccountRegionPreferenceService~getPreferenceWithFallback - Preference not found in storage."
+1758117269287 main info "newAccountRegionPreferenceService~getToggleMenuTemplate - Using preference:","useUSRegion"
+1758117269310 main info "userPartitionService~init: Success"
+1758117269343 main info "userPartitionService: State of v8 partition system:"
+1758117269344 main info "shell~init~getPartitionToLoad: loading scratchpad partition"
+1758117269345 main info "userPartitionService: List of partitions:",[{"partitionId":"eaf50725-4f36-4272-9806-577b8ad6e20f","namespace":"scratchPad","userId":0,"teamId":0,"isDirty":false}]
+1758117269345 main info "userPartitionService: users global meta:",{}
+1758117269345 main info "Main:windowManager~newRequesterWindow: Fetch and update runtime config: undefined"
+1758117275261 main info "RuntimeIPCAgent~started: Success"
+1758117275314 main info "Main~scratchpadThemeAction:: action: set, value: dark"
+1758117275324 main info "Main~scratchpadThemeAction:: action: set, value: dark"
+1758117275350 main info "Main~scratchpadThemeAction:: action: set, value: dark"
+1758117275373 main info "UpdateHandler~app-update-events - Received event",{"name":"checkForElectronVersionUpdated","namespace":"appUpdate"}
+1758117275386 main info "windowManager: First requester booted successfully."
+1758117275387 main info "windowManager~restoreWindows: Restoring requester windows"
+1758117275388 main info "WebVersionService: Initialized successfully with version: undefined"
+1758117275389 main info "Main~AppEvents - Received booted event for process requester.Version undefined UI Version: undefined Desktop Platform Version: 11.62.1"
+[18096:0917/105445.169557:ERROR:gl_surface_presentation_helper.cc(260)] GetVSyncParametersIfAvailable() failed for 1 times!
+1758117286094 main info "UpdateHandler~app-update-events - Received event",{"name":"updateElectron","namespace":"appUpdate","data":{"channel":"stable","version":"11.62.1","downloadVersion":"11.63.3","appId":"9e52d965-3f00-4f44-bca6-7c13bfcf6023","userAgent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Postman/11.62.1 Electron/33.4.11 Safari/537.36","platform":"LINUX","arch":"64","downloadURL":"https://dl.pstmn.io/download/version/11.63.3/linux_64","updateServerDomain":"https://dl.pstmn.io/","additionalParamsString":"installationId=9e52d965-3f00-4f44-bca6-7c13bfcf6023&userId=0&syncEnabled=false&teamPlan=&teamId=0","userId":"0"}}
+1758117286095 main info "LinuxUpdater~downloadUpdate - UpdateInfo received",{"channel":"stable","version":"11.62.1","downloadVersion":"11.63.3","appId":"9e52d965-3f00-4f44-bca6-7c13bfcf6023","userAgent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Postman/11.62.1 Electron/33.4.11 Safari/537.36","platform":"LINUX","arch":"64","downloadURL":"https://dl.pstmn.io/download/version/11.63.3/linux_64","updateServerDomain":"https://dl.pstmn.io/","additionalParamsString":"installationId=9e52d965-3f00-4f44-bca6-7c13bfcf6023&userId=0&syncEnabled=false&teamPlan=&teamId=0","userId":"0"}
+1758117286560 main info "Main - model-events~user - (users, add) received"
+1758117286615 main info "WebVersionService: Resetting UI version as user logged out/switched account"
+1758117286617 main info "WebVersionService: Resetting web app version"
+1758117287381 main info "AuthHandler~open: Received dom-ready event."
+1758117287388 main info "AuthHandler~open: Received did-finish-load event."
+1758117287657 main warn "AuthHandler~open: Current app is not default protocol client - Falling back to polling mechanism."
+1758117287666 main info "newAccountRegionPreferenceService~getPreferenceWithFallback - Preference not found in storage."
+1758117287667 main info "newAccountRegionPreferenceService~getRegionPreference - Using preference:","useUSRegion"
+1758117287668 main info "AuthHandler~open: new Account region preference:","us"
+1758117287669 main info "AuthHandler~open: get multiLoginToken token."
+1758117287669 main info "AuthHandler~open: Publishing initialize event to auth-window channel."
+Gtk-Message: 10:55:11.384: Not loading module "atk-bridge": The functionality is provided by GTK natively. Please try to not load it.
+1758117370487 main info "LinuxAutoUpdater~Extraction completed",{"packageName":"Postman","eID":"Postman-1758117286095","downloadURL":"https://dl.pstmn.io/download/version/11.63.3/linux_64","downloadDirectory":"/opt/dev/tools/postman/Postman","downloadInfo":{"status":"DOWNLOAD_COMPLETED","error":null,"downloadDirectory":"/opt/dev/tools/postman/Postman"},"extractInfo":{"status":"EXTRACTION_SUCCESSFUL","error":null,"extractDirectory":"/opt/dev/tools/postman/Postman","standardOutput":"","standardError":""}}
+1758117370488 main info "@postman/app-updater: Update updateDownloaded","","Postman 11.63.3","","https://dl.pstmn.io/download/version/11.63.3/linux_64"
+1758117370489 main info "UpdateHandler~app-update-events - Received event",{"name":"electronAppUpdateDownloaded","namespace":"appUpdate","data":{"releaseName":"Postman 11.63.3","notes":"","date":"","URL":"https://dl.pstmn.io/download/version/11.63.3/linux_64"}}
+[18096:0917/110038.426247:ERROR:gl_surface_presentation_helper.cc(260)] GetVSyncParametersIfAvailable() failed for 2 times!
+Gtk-Message: 11:00:42.808: Not loading module "atk-bridge": The functionality is provided by GTK natively. Please try to not load it.
+1758117667637 main info "Shell~init~loginUser: associating the user ","41089693"," with transit partition"
+1758117667638 main info "userPartitionService~getNewPartitionId: creating a partition with userId and teamId as 0"
+1758117667742 main info "userPartitionService~associateTransitPartition: ",{"partitionId":"417a2971-2fcd-4dab-9644-963f26924f57","context":{"namespace":"users","userId":"41089693","teamId":"0","region":"us"}}
+1758117667776 main info "userPartitionService: State of v8 partition system:"
+1758117667777 main info "userPartitionService: List of partitions:",[{"partitionId":"417a2971-2fcd-4dab-9644-963f26924f57","namespace":"users","userId":"41089693","teamId":"0","lastUpdated":"2025-09-17T14:01:07.741Z"},{"partitionId":"eaf50725-4f36-4272-9806-577b8ad6e20f","namespace":"scratchPad","userId":0,"teamId":0,"isDirty":false}]
+1758117667777 main info "userPartitionService: users global meta:",{}
+1758117667788 main info "Main:windowManager~newRequesterWindow: Fetch and update runtime config: us"
+1758117667856 main info "getDesktopReleaseVersionAsQueryParams: webVersion: "
+[18096:0917/110110.424407:ERROR:gl_surface_presentation_helper.cc(260)] GetVSyncParametersIfAvailable() failed for 3 times!
+1758117672581 main info "Main~getRemoteInitPath:: "
+1758117672841 main info "Main - model-events~user - (user, update) received"
+1758117672844 main info "Main~reload: https://desktop.postman.com/?desktopVersion=11.62.1&userId=41089693&teamId=0&region=us"
+1758117673505 main info "UpdateHandler~app-update-events - Received event",{"name":"checkForElectronVersionUpdated","namespace":"appUpdate"}
+1758117673517 main info "INTERCEPTOR CONNECTIVITY: Connecting to Interceptor Bridge"
+1758117673550 main info "windowManager: First requester booted successfully."
+1758117673551 main info "windowManager~restoreWindows: Restoring requester windows"
+1758117673552 main info "WebVersionService: Initialized successfully with version: 11.62.5-ui-250910-0110"
+1758117673552 main info "Main~AppEvents - Received booted event for process requester.Version 11.62.5 UI Version: 11.62.5-ui-250910-0110 Desktop Platform Version: 11.62.1"
+1758117673770 main info "Main~getRemoteInitPath:: "
+1758117675974 main info "Main~getRemoteInitPath:: "
+1758117676229 main info "Main - model-events~user - (user, update) received"
+1758117676889 main info "UpdateHandler~app-update-events - Received event",{"name":"checkForElectronVersionUpdated","namespace":"appUpdate"}
+1758117676921 main info "WebVersionService: Initialized successfully with version: 11.62.5-ui-250910-0110"
+1758117676921 main info "Main~AppEvents - Received booted event for process requester.Version 11.62.5 UI Version: 11.62.5-ui-250910-0110 Desktop Platform Version: 11.62.1"
+1758117677066 main info "Main~getRemoteInitPath:: "
+1758117678183 main info "INTERCEPTOR CONNECTIVITY: Attempting to start websocket server on port 15611"
+1758117679180 main info "Main - model-events~user - (user, bootstrapUser) received"
+1758117679181 main info "model-events~user - bootstrapUser received"
+[20231:0917/110120.740136:ERROR:ffmpeg_common.cc(970)] Unsupported pixel format: -1
+1758117682165 main info "Main~getPlatformLaunchPerfMetrics"
+1758117682174 main info "Main - model-events~user - (user, bootstrapUser) received"
+1758117682175 main info "model-events~user - bootstrapUser received"
+1758117684202 main info "Agent.worker: Agent process started"
+1758117684208 main info "Initializing provider:","runtime"
+1758117684209 main info "Initializing provider:","cloudFiles"
+1758117684210 main info "Agent.worker: Provider initialized","cloudFiles"
+1758117684825 main info "Agent.worker: Provider initialized","runtime"
+1758117687650 main info "UpdateHandler~app-update-events - Received event",{"name":"updateElectron","namespace":"appUpdate","data":{"channel":"stable","version":"11.62.1","downloadVersion":"11.63.3","appId":"9e52d965-3f00-4f44-bca6-7c13bfcf6023","userAgent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Postman/11.62.1 Electron/33.4.11 Safari/537.36","platform":"LINUX","arch":"64","downloadURL":"https://dl.pstmn.io/download/version/11.63.3/linux_64","updateServerDomain":"https://dl.pstmn.io/","additionalParamsString":"installationId=9e52d965-3f00-4f44-bca6-7c13bfcf6023&userId=41089693&syncEnabled=true&teamPlan=&teamId=0","userId":"41089693"}}
+1758117687650 main info "LinuxUpdater~downloadUpdate - UpdateInfo received",{"channel":"stable","version":"11.62.1","downloadVersion":"11.63.3","appId":"9e52d965-3f00-4f44-bca6-7c13bfcf6023","userAgent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Postman/11.62.1 Electron/33.4.11 Safari/537.36","platform":"LINUX","arch":"64","downloadURL":"https://dl.pstmn.io/download/version/11.63.3/linux_64","updateServerDomain":"https://dl.pstmn.io/","additionalParamsString":"installationId=9e52d965-3f00-4f44-bca6-7c13bfcf6023&userId=41089693&syncEnabled=true&teamPlan=&teamId=0","userId":"41089693"}
+1758117705970 main info "Initializing provider:","fs"
+1758117705971 main info "Agent.worker: Provider initialized","fs"
+1758117771413 main info "LinuxAutoUpdater~Extraction completed",{"packageName":"Postman","eID":"Postman-1758117687651","downloadURL":"https://dl.pstmn.io/download/version/11.63.3/linux_64","downloadDirectory":"/opt/dev/tools/postman/Postman","downloadInfo":{"status":"DOWNLOAD_COMPLETED","error":null,"downloadDirectory":"/opt/dev/tools/postman/Postman"},"extractInfo":{"status":"EXTRACTION_SUCCESSFUL","error":null,"extractDirectory":"/opt/dev/tools/postman/Postman","standardOutput":"","standardError":""}}
+1758117771414 main info "@postman/app-updater: Update updateDownloaded","","Postman 11.63.3","","https://dl.pstmn.io/download/version/11.63.3/linux_64"
+1758117771415 main info "UpdateHandler~app-update-events - Received event",{"name":"electronAppUpdateDownloaded","namespace":"appUpdate","data":{"releaseName":"Postman 11.63.3","notes":"","date":"","URL":"https://dl.pstmn.io/download/version/11.63.3/linux_64"}}

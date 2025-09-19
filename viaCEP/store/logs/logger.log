@@ -1,0 +1,277 @@
+2025-09-16 17:33:50 [] [debug]: Store directory location used: /opt/dev/workspace/hclSofy/agenda/store
+2025-09-16 17:33:50 [] [debug]: config.json file not found in the store directory, generating a new one using configDefault.
+2025-09-16 17:33:50 [] [info]: config.json file not found, generating a new one: /opt/dev/workspace/hclSofy/agenda/store/config.json
+2025-09-16 17:33:50 [] [debug]: This installation is a node-based version of DXClient.
+2025-09-16 17:33:50 [sp_push] [debug]: Inside validateOptions function
+2025-09-16 17:33:50 [sp_push] [debug]: Command name: deploy-scriptapplication
+2025-09-16 17:33:50 [sp_push] [debug]: Deploy script application execution started
+2025-09-16 17:33:50 [sp_push] [debug]: Entering the pushScriptApplication function.
+2025-09-16 17:33:50 [sp_push] [debug]: contentRoot: ./build
+2025-09-16 17:33:50 [sp_push] [debug]: urlPath: /wps/mycontenthandler
+2025-09-16 17:33:50 [sp_push] [debug]: Entering the validateConfig function.
+2025-09-16 17:33:50 [sp_push] [debug]: separator : /
+2025-09-16 17:33:50 [sp_push] [debug]: updated wcmContentPaths : Script Portlet Library/Script Portlet Applications/viacep
+2025-09-16 17:33:50 [sp_push] [debug]: Exiting the validateConfig function.
+2025-09-16 17:33:50 [sp_push] [debug]: constructedContentpath: Script Portlet Library/Script Portlet Applications/viacep
+2025-09-16 17:33:50 [sp_push] [debug]: wcmContentPaths: Script Portlet Library/Script Portlet Applications/viacep
+2025-09-16 17:33:50 [sp_push] [debug]: Entering the loadMainHtmlFile function.
+2025-09-16 17:33:50 [sp_push] [debug]: mainHtmlFile index.html, prebuiltZip: undefined
+2025-09-16 17:33:50 [sp_push] [debug]: Exiting the loadMainHtmlFile function.
+2025-09-16 17:33:50 [sp_push] [info]: Begin content push to Portal.
+2025-09-16 17:33:50 [sp_push] [debug]: Push URL: https://dx.sbx0022.play.hclsofy.com:443/wps/mycontenthandler.
+2025-09-16 17:33:50 [sp_push] [info]: WCM content ID: .
+2025-09-16 17:33:50 [sp_push] [info]: WCM Content Path: .
+2025-09-16 17:33:50 [sp_push] [info]: WCM Content Title: viaCep.
+2025-09-16 17:33:50 [sp_push] [info]: Main HTML file: index.html.
+2025-09-16 17:33:50 [sp_push] [info]: PrebuiltZip path does not exist.
+2025-09-16 17:33:50 [sp_push] [debug]: Entering the createZip function.
+2025-09-16 17:33:50 [sp_push] [debug]: contentRoot ; /opt/dev/workspace/hclSofy/agenda/build
+2025-09-16 17:33:50 [sp_push] [debug]: tmpZip :{
+  name: '/tmp/tmp--42462-o1RxJMEPyhtQ-.zip',
+  fd: undefined,
+  removeCallback: [Function: _cleanupCallback]
+}
+2025-09-16 17:33:50 [sp_push] [debug]: Ignore file not detected. Skipping checking of ignore paths.
+2025-09-16 17:33:50 [sp_push] [debug]: Exiting the createZip function.
+2025-09-16 17:33:50 [sp_push] [debug]: Entering the logZipInfo function.
+2025-09-16 17:33:50 [sp_push] [debug]: zipFilePath: /tmp/tmp--42462-o1RxJMEPyhtQ-.zip, zippedFiles: []
+2025-09-16 17:33:50 [sp_push] [info]: Archive file: 
+
+	/tmp/tmp--42462-o1RxJMEPyhtQ-.zip
+	(263463 bytes in 0 files) 
+.
+2025-09-16 17:33:50 [sp_push] [debug]: Exiting the logZipInfo function.
+2025-09-16 17:33:55 [sp_push] [debug]: Response of api call in axiosService - {
+  status: 200,
+  statusText: 'OK',
+  headers: [Object [AxiosHeaders]],
+  config: [Object],
+  request: [ClientRequest],
+  data: [Object]
+}
+2025-09-16 17:33:55 [sp_push] [info]: Content push was successful.
+2025-09-16 17:33:55 [sp_push] [info]: End content push to Portal.
+2025-09-16 17:33:55 [sp_push] [info]: Body content: {"results":{"status":"success","importedFiles":{"file":[{"filename":"HTML/index.html"},{"filename":"JavaScript/static/js/main.cba82376.js"},{"filename":"Other/manifest.json"},{"filename":"Other/asset-manifest.json"}]},"skippedFiles":"","message":"The file that you selected was imported successfully.","contentId":"9c4210a0-fb83-467b-84bd-7698a9fda001"}}.
+2025-09-16 17:33:55 [sp_push] [debug]: Response code from the invoke function: { results: [Object] }
+2025-09-16 17:33:55 [sp_push] [debug]: Deploy script application execution completed
+2025-09-16 17:33:55 [sp_push] [debug]: Exit code : true, isValidationError : false
+2025-09-17 10:17:32 [] [debug]: Store directory location used: /opt/dev/workspace/hclSofy/viaCEP/store
+2025-09-17 10:17:32 [] [debug]: This installation is a node-based version of DXClient.
+2025-09-17 10:17:32 [sp_push] [debug]: Inside validateOptions function
+2025-09-17 10:17:32 [sp_push] [debug]: Command name: deploy-scriptapplication
+2025-09-17 10:17:32 [sp_push] [debug]: Deploy script application execution started
+2025-09-17 10:17:32 [sp_push] [debug]: Entering the pushScriptApplication function.
+2025-09-17 10:17:32 [sp_push] [debug]: contentRoot: ./build
+2025-09-17 10:17:32 [sp_push] [debug]: urlPath: /wps/mycontenthandler
+2025-09-17 10:17:32 [sp_push] [debug]: Entering the validateConfig function.
+2025-09-17 10:17:32 [sp_push] [debug]: separator : /
+2025-09-17 10:17:32 [sp_push] [debug]: updated wcmContentPaths : Script Portlet Library/Script Portlet Applications/viacep
+2025-09-17 10:17:32 [sp_push] [debug]: Exiting the validateConfig function.
+2025-09-17 10:17:32 [sp_push] [debug]: constructedContentpath: Script Portlet Library/Script Portlet Applications/viacep
+2025-09-17 10:17:32 [sp_push] [debug]: wcmContentPaths: Script Portlet Library/Script Portlet Applications/viacep
+2025-09-17 10:17:32 [sp_push] [debug]: Entering the loadMainHtmlFile function.
+2025-09-17 10:17:32 [sp_push] [debug]: mainHtmlFile index.html, prebuiltZip: undefined
+2025-09-17 10:17:32 [sp_push] [debug]: Exiting the loadMainHtmlFile function.
+2025-09-17 10:17:32 [sp_push] [info]: Begin content push to Portal.
+2025-09-17 10:17:32 [sp_push] [debug]: Push URL: https://dx.sbx0022.play.hclsofy.com:443/wps/mycontenthandler.
+2025-09-17 10:17:32 [sp_push] [info]: WCM content ID: .
+2025-09-17 10:17:32 [sp_push] [info]: WCM Content Path: .
+2025-09-17 10:17:32 [sp_push] [info]: WCM Content Title: viaCep.
+2025-09-17 10:17:32 [sp_push] [info]: Main HTML file: index.html.
+2025-09-17 10:17:32 [sp_push] [info]: PrebuiltZip path does not exist.
+2025-09-17 10:17:32 [sp_push] [debug]: Entering the createZip function.
+2025-09-17 10:17:32 [sp_push] [debug]: contentRoot ; /opt/dev/workspace/hclSofy/viaCEP/build
+2025-09-17 10:17:32 [sp_push] [debug]: tmpZip :{
+  name: '/tmp/tmp--14069-ZFjGWgKb2WcH-.zip',
+  fd: undefined,
+  removeCallback: [Function: _cleanupCallback]
+}
+2025-09-17 10:17:32 [sp_push] [debug]: Ignore file not detected. Skipping checking of ignore paths.
+2025-09-17 10:17:32 [sp_push] [debug]: Exiting the createZip function.
+2025-09-17 10:17:32 [sp_push] [debug]: Entering the logZipInfo function.
+2025-09-17 10:17:32 [sp_push] [debug]: zipFilePath: /tmp/tmp--14069-ZFjGWgKb2WcH-.zip, zippedFiles: []
+2025-09-17 10:17:32 [sp_push] [info]: Archive file: 
+
+	/tmp/tmp--14069-ZFjGWgKb2WcH-.zip
+	(264899 bytes in 0 files) 
+.
+2025-09-17 10:17:32 [sp_push] [debug]: Exiting the logZipInfo function.
+2025-09-17 10:17:37 [sp_push] [debug]: Response of api call in axiosService - {
+  status: 200,
+  statusText: 'OK',
+  headers: [Object [AxiosHeaders]],
+  config: [Object],
+  request: [ClientRequest],
+  data: [Object]
+}
+2025-09-17 10:17:37 [sp_push] [info]: Content push was successful.
+2025-09-17 10:17:37 [sp_push] [info]: End content push to Portal.
+2025-09-17 10:17:37 [sp_push] [info]: Body content: {"results":{"status":"success","importedFiles":{"file":[{"filename":"HTML/index.html"},{"filename":"JavaScript/static/js/main.91640a8d.js"},{"filename":"CSS/static/css/main.48ea5025.css"},{"filename":"Other/manifest.json"},{"filename":"Other/asset-manifest.json"}]},"skippedFiles":"","message":"The file that you selected was imported successfully.","contentId":"9c4210a0-fb83-467b-84bd-7698a9fda001"}}.
+2025-09-17 10:17:37 [sp_push] [debug]: Response code from the invoke function: { results: [Object] }
+2025-09-17 10:17:37 [sp_push] [debug]: Deploy script application execution completed
+2025-09-17 10:17:37 [sp_push] [debug]: Exit code : true, isValidationError : false
+2025-09-17 10:35:48 [] [debug]: Store directory location used: /opt/dev/workspace/hclSofy/viaCEP/store
+2025-09-17 10:35:48 [] [debug]: This installation is a node-based version of DXClient.
+2025-09-17 10:35:49 [sp_push] [debug]: Inside validateOptions function
+2025-09-17 10:35:49 [sp_push] [debug]: Command name: deploy-scriptapplication
+2025-09-17 10:35:49 [sp_push] [debug]: Deploy script application execution started
+2025-09-17 10:35:49 [sp_push] [debug]: Entering the pushScriptApplication function.
+2025-09-17 10:35:49 [sp_push] [debug]: contentRoot: ./build
+2025-09-17 10:35:49 [sp_push] [debug]: urlPath: /wps/mycontenthandler
+2025-09-17 10:35:49 [sp_push] [debug]: Entering the validateConfig function.
+2025-09-17 10:35:49 [sp_push] [debug]: separator : /
+2025-09-17 10:35:49 [sp_push] [debug]: updated wcmContentPaths : Script Portlet Library/Script Portlet Applications/viacep
+2025-09-17 10:35:49 [sp_push] [debug]: Exiting the validateConfig function.
+2025-09-17 10:35:49 [sp_push] [debug]: constructedContentpath: Script Portlet Library/Script Portlet Applications/viacep
+2025-09-17 10:35:49 [sp_push] [debug]: wcmContentPaths: Script Portlet Library/Script Portlet Applications/viacep
+2025-09-17 10:35:49 [sp_push] [debug]: Entering the loadMainHtmlFile function.
+2025-09-17 10:35:49 [sp_push] [debug]: mainHtmlFile index.html, prebuiltZip: undefined
+2025-09-17 10:35:49 [sp_push] [debug]: Exiting the loadMainHtmlFile function.
+2025-09-17 10:35:49 [sp_push] [info]: Begin content push to Portal.
+2025-09-17 10:35:49 [sp_push] [debug]: Push URL: https://dx.sbx0022.play.hclsofy.com:443/wps/mycontenthandler.
+2025-09-17 10:35:49 [sp_push] [info]: WCM content ID: .
+2025-09-17 10:35:49 [sp_push] [info]: WCM Content Path: .
+2025-09-17 10:35:49 [sp_push] [info]: WCM Content Title: viaCep.
+2025-09-17 10:35:49 [sp_push] [info]: Main HTML file: index.html.
+2025-09-17 10:35:49 [sp_push] [info]: PrebuiltZip path does not exist.
+2025-09-17 10:35:49 [sp_push] [debug]: Entering the createZip function.
+2025-09-17 10:35:49 [sp_push] [debug]: contentRoot ; /opt/dev/workspace/hclSofy/viaCEP/build
+2025-09-17 10:35:49 [sp_push] [debug]: tmpZip :{
+  name: '/tmp/tmp--15522-CYyGTcft1L8l-.zip',
+  fd: undefined,
+  removeCallback: [Function: _cleanupCallback]
+}
+2025-09-17 10:35:49 [sp_push] [debug]: Ignore file not detected. Skipping checking of ignore paths.
+2025-09-17 10:35:49 [sp_push] [debug]: Exiting the createZip function.
+2025-09-17 10:35:49 [sp_push] [debug]: Entering the logZipInfo function.
+2025-09-17 10:35:49 [sp_push] [debug]: zipFilePath: /tmp/tmp--15522-CYyGTcft1L8l-.zip, zippedFiles: []
+2025-09-17 10:35:49 [sp_push] [info]: Archive file: 
+
+	/tmp/tmp--15522-CYyGTcft1L8l-.zip
+	(264899 bytes in 0 files) 
+.
+2025-09-17 10:35:49 [sp_push] [debug]: Exiting the logZipInfo function.
+2025-09-17 10:35:52 [sp_push] [debug]: Response of api call in axiosService - {
+  status: 200,
+  statusText: 'OK',
+  headers: [Object [AxiosHeaders]],
+  config: [Object],
+  request: [ClientRequest],
+  data: [Object]
+}
+2025-09-17 10:35:52 [sp_push] [info]: Content push was successful.
+2025-09-17 10:35:52 [sp_push] [info]: End content push to Portal.
+2025-09-17 10:35:52 [sp_push] [info]: Body content: {"results":{"status":"success","importedFiles":{"file":[{"filename":"HTML/index.html"},{"filename":"JavaScript/static/js/main.91640a8d.js"},{"filename":"CSS/static/css/main.48ea5025.css"},{"filename":"Other/manifest.json"},{"filename":"Other/asset-manifest.json"}]},"skippedFiles":"","message":"The file that you selected was imported successfully.","contentId":"9c4210a0-fb83-467b-84bd-7698a9fda001"}}.
+2025-09-17 10:35:52 [sp_push] [debug]: Response code from the invoke function: { results: [Object] }
+2025-09-17 10:35:52 [sp_push] [debug]: Deploy script application execution completed
+2025-09-17 10:35:52 [sp_push] [debug]: Exit code : true, isValidationError : false
+2025-09-17 10:36:40 [] [debug]: Store directory location used: /opt/dev/workspace/hclSofy/viaCEP/store
+2025-09-17 10:36:40 [] [debug]: This installation is a node-based version of DXClient.
+2025-09-17 10:36:40 [sp_push] [debug]: Inside validateOptions function
+2025-09-17 10:36:40 [sp_push] [debug]: Command name: deploy-scriptapplication
+2025-09-17 10:36:40 [sp_push] [debug]: Deploy script application execution started
+2025-09-17 10:36:41 [sp_push] [debug]: Entering the pushScriptApplication function.
+2025-09-17 10:36:41 [sp_push] [debug]: contentRoot: ./build
+2025-09-17 10:36:41 [sp_push] [debug]: urlPath: /wps/mycontenthandler
+2025-09-17 10:36:41 [sp_push] [debug]: Entering the validateConfig function.
+2025-09-17 10:36:41 [sp_push] [debug]: separator : /
+2025-09-17 10:36:41 [sp_push] [debug]: updated wcmContentPaths : Script Portlet Library/Script Portlet Applications/viacep
+2025-09-17 10:36:41 [sp_push] [debug]: Exiting the validateConfig function.
+2025-09-17 10:36:41 [sp_push] [debug]: constructedContentpath: Script Portlet Library/Script Portlet Applications/viacep
+2025-09-17 10:36:41 [sp_push] [debug]: wcmContentPaths: Script Portlet Library/Script Portlet Applications/viacep
+2025-09-17 10:36:41 [sp_push] [debug]: Entering the loadMainHtmlFile function.
+2025-09-17 10:36:41 [sp_push] [debug]: mainHtmlFile index.html, prebuiltZip: undefined
+2025-09-17 10:36:41 [sp_push] [debug]: Exiting the loadMainHtmlFile function.
+2025-09-17 10:36:41 [sp_push] [info]: Begin content push to Portal.
+2025-09-17 10:36:41 [sp_push] [debug]: Push URL: https://dx.sbx0022.play.hclsofy.com:443/wps/mycontenthandler.
+2025-09-17 10:36:41 [sp_push] [info]: WCM content ID: .
+2025-09-17 10:36:41 [sp_push] [info]: WCM Content Path: .
+2025-09-17 10:36:41 [sp_push] [info]: WCM Content Title: viaCep.
+2025-09-17 10:36:41 [sp_push] [info]: Main HTML file: index.html.
+2025-09-17 10:36:41 [sp_push] [info]: PrebuiltZip path does not exist.
+2025-09-17 10:36:41 [sp_push] [debug]: Entering the createZip function.
+2025-09-17 10:36:41 [sp_push] [debug]: contentRoot ; /opt/dev/workspace/hclSofy/viaCEP/build
+2025-09-17 10:36:41 [sp_push] [debug]: tmpZip :{
+  name: '/tmp/tmp--15744-Not6m6BUO9Zr-.zip',
+  fd: undefined,
+  removeCallback: [Function: _cleanupCallback]
+}
+2025-09-17 10:36:41 [sp_push] [debug]: Ignore file not detected. Skipping checking of ignore paths.
+2025-09-17 10:36:41 [sp_push] [debug]: Exiting the createZip function.
+2025-09-17 10:36:41 [sp_push] [debug]: Entering the logZipInfo function.
+2025-09-17 10:36:41 [sp_push] [debug]: zipFilePath: /tmp/tmp--15744-Not6m6BUO9Zr-.zip, zippedFiles: []
+2025-09-17 10:36:41 [sp_push] [info]: Archive file: 
+
+	/tmp/tmp--15744-Not6m6BUO9Zr-.zip
+	(265310 bytes in 0 files) 
+.
+2025-09-17 10:36:41 [sp_push] [debug]: Exiting the logZipInfo function.
+2025-09-17 10:36:44 [sp_push] [debug]: Response of api call in axiosService - {
+  status: 200,
+  statusText: 'OK',
+  headers: [Object [AxiosHeaders]],
+  config: [Object],
+  request: [ClientRequest],
+  data: [Object]
+}
+2025-09-17 10:36:44 [sp_push] [info]: Content push was successful.
+2025-09-17 10:36:44 [sp_push] [info]: End content push to Portal.
+2025-09-17 10:36:44 [sp_push] [info]: Body content: {"results":{"status":"success","importedFiles":{"file":[{"filename":"HTML/index.html"},{"filename":"JavaScript/static/js/main.91640a8d.js"},{"filename":"CSS/static/css/main.2b0f6cb2.css"},{"filename":"Other/manifest.json"},{"filename":"Other/asset-manifest.json"}]},"skippedFiles":"","message":"The file that you selected was imported successfully.","contentId":"9c4210a0-fb83-467b-84bd-7698a9fda001"}}.
+2025-09-17 10:36:44 [sp_push] [debug]: Response code from the invoke function: { results: [Object] }
+2025-09-17 10:36:44 [sp_push] [debug]: Deploy script application execution completed
+2025-09-17 10:36:44 [sp_push] [debug]: Exit code : true, isValidationError : false
+2025-09-17 10:41:05 [] [debug]: Store directory location used: /opt/dev/workspace/hclSofy/viaCEP/store
+2025-09-17 10:41:05 [] [debug]: This installation is a node-based version of DXClient.
+2025-09-17 10:41:05 [sp_push] [debug]: Inside validateOptions function
+2025-09-17 10:41:05 [sp_push] [debug]: Command name: deploy-scriptapplication
+2025-09-17 10:41:05 [sp_push] [debug]: Deploy script application execution started
+2025-09-17 10:41:05 [sp_push] [debug]: Entering the pushScriptApplication function.
+2025-09-17 10:41:05 [sp_push] [debug]: contentRoot: ./build
+2025-09-17 10:41:05 [sp_push] [debug]: urlPath: /wps/mycontenthandler
+2025-09-17 10:41:05 [sp_push] [debug]: Entering the validateConfig function.
+2025-09-17 10:41:05 [sp_push] [debug]: separator : /
+2025-09-17 10:41:05 [sp_push] [debug]: updated wcmContentPaths : Script Portlet Library/Script Portlet Applications/viacep
+2025-09-17 10:41:05 [sp_push] [debug]: Exiting the validateConfig function.
+2025-09-17 10:41:05 [sp_push] [debug]: constructedContentpath: Script Portlet Library/Script Portlet Applications/viacep
+2025-09-17 10:41:05 [sp_push] [debug]: wcmContentPaths: Script Portlet Library/Script Portlet Applications/viacep
+2025-09-17 10:41:05 [sp_push] [debug]: Entering the loadMainHtmlFile function.
+2025-09-17 10:41:05 [sp_push] [debug]: mainHtmlFile index.html, prebuiltZip: undefined
+2025-09-17 10:41:05 [sp_push] [debug]: Exiting the loadMainHtmlFile function.
+2025-09-17 10:41:05 [sp_push] [info]: Begin content push to Portal.
+2025-09-17 10:41:05 [sp_push] [debug]: Push URL: https://dx.sbx0022.play.hclsofy.com:443/wps/mycontenthandler.
+2025-09-17 10:41:05 [sp_push] [info]: WCM content ID: .
+2025-09-17 10:41:05 [sp_push] [info]: WCM Content Path: .
+2025-09-17 10:41:05 [sp_push] [info]: WCM Content Title: viaCep.
+2025-09-17 10:41:05 [sp_push] [info]: Main HTML file: index.html.
+2025-09-17 10:41:05 [sp_push] [info]: PrebuiltZip path does not exist.
+2025-09-17 10:41:05 [sp_push] [debug]: Entering the createZip function.
+2025-09-17 10:41:05 [sp_push] [debug]: contentRoot ; /opt/dev/workspace/hclSofy/viaCEP/build
+2025-09-17 10:41:05 [sp_push] [debug]: tmpZip :{
+  name: '/tmp/tmp--16548-3zrQf9Y3byKJ-.zip',
+  fd: undefined,
+  removeCallback: [Function: _cleanupCallback]
+}
+2025-09-17 10:41:05 [sp_push] [debug]: Ignore file not detected. Skipping checking of ignore paths.
+2025-09-17 10:41:05 [sp_push] [debug]: Exiting the createZip function.
+2025-09-17 10:41:05 [sp_push] [debug]: Entering the logZipInfo function.
+2025-09-17 10:41:05 [sp_push] [debug]: zipFilePath: /tmp/tmp--16548-3zrQf9Y3byKJ-.zip, zippedFiles: []
+2025-09-17 10:41:05 [sp_push] [info]: Archive file: 
+
+	/tmp/tmp--16548-3zrQf9Y3byKJ-.zip
+	(265362 bytes in 0 files) 
+.
+2025-09-17 10:41:05 [sp_push] [debug]: Exiting the logZipInfo function.
+2025-09-17 10:41:08 [sp_push] [debug]: Response of api call in axiosService - {
+  status: 200,
+  statusText: 'OK',
+  headers: [Object [AxiosHeaders]],
+  config: [Object],
+  request: [ClientRequest],
+  data: [Object]
+}
+2025-09-17 10:41:08 [sp_push] [info]: Content push was successful.
+2025-09-17 10:41:08 [sp_push] [info]: End content push to Portal.
+2025-09-17 10:41:08 [sp_push] [info]: Body content: {"results":{"status":"success","importedFiles":{"file":[{"filename":"HTML/index.html"},{"filename":"JavaScript/static/js/main.2ae79009.js"},{"filename":"CSS/static/css/main.2b0f6cb2.css"},{"filename":"Other/manifest.json"},{"filename":"Other/asset-manifest.json"}]},"skippedFiles":"","message":"The file that you selected was imported successfully.","contentId":"9c4210a0-fb83-467b-84bd-7698a9fda001"}}.
+2025-09-17 10:41:08 [sp_push] [debug]: Response code from the invoke function: { results: [Object] }
+2025-09-17 10:41:08 [sp_push] [debug]: Deploy script application execution completed
+2025-09-17 10:41:08 [sp_push] [debug]: Exit code : true, isValidationError : false
